@@ -6,8 +6,8 @@ from moviepy import * # UPDATED for MoviePy 2.0
 from pytrends.request import TrendReq
 
 # --- CONFIGURATION ---
-PEXELS_API_KEY = "oMtQNW6WRd0oU1Ld3fjHbiJZt7I4Tm6AG9IjYgtJ2bCyaPXhNYuqxvka"
-GEMINI_API_KEY = "AIzaSyAy0aJkjL7mTDyBwsTMTpfG1qx5rnRpQW8"
+PEXELS_API_KEY = "api"
+GEMINI_API_KEY = "API"
 # Save to the 'output' folder so we can access it from outside Docker
 OUTPUT_VIDEO_NAME = "output/autotube_video.mp4"
 
@@ -115,4 +115,5 @@ if __name__ == "__main__":
     audio = generate_audio(script)
     images = download_images(topic, count=4)
     if images:
+
         create_video(audio, images, OUTPUT_VIDEO_NAME)
